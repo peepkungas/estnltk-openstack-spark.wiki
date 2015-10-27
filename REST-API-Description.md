@@ -31,7 +31,7 @@ Accept|	No|	Determine the response format, as per usual HTTP content negotiation
 
 
 |Parameter Name| Required|	Description	|Valid Values	|Default Values| 
-|-----------------|--------|------------------------------|------------------------|-------------------|
+|:---------------:|:--------:|:--------------------------------------:|:---------------:|:---------------:|
 |document	|No	|The document to be processed, either document or documentUrl, only one must be specified. It is an error to specify both document and documentUrl.|	JSON string representing the document content.|	n/a|
 |documentUrl|	No|	The URL of the document to be processed. Either this or document parameter must be specified. It is an error to specify both. The document URL must be accessible to the service, i.e. it must be publically accessible and must not require authentication or cookies to be set to access the URL.| 	JSON String representing a publicly accessible URL.	|n/a|
 |mimeType	|Yes	|The MIME type of the document to be processed. This must be one of the MIME types supported by GATE; as| text/plain for plain text documents, text/xml for XML documents, text/html for HTML documents,text/x-json-twitter for Twitter JSON format,text/x-cochrane for documents in the "Cochrane library" format, and text/x-pubmed for Pubmed format documents, text/x-mediawiki for MediaWiki format documents|	JSON is default response format |
